@@ -22,7 +22,7 @@ $ lmms-pkg --export my-project.mmp package-directory/ --no-sf2
 
 ### No zip ###
 
-You can decide to not compress the package directory by using use `--no-zip`
+You can decide to not compress the package directory by using `--no-zip`
 
 ```
 $ lmms-pkg --export my-project.mmp package-directory/ --no-zip
@@ -53,7 +53,7 @@ On Windows, if your LMMS executable is in a path that contains spaces ("Program 
 $ lmms-pkg --export my-project.mmpz package-directory/ --lmms-exe "D:/Program\ Files/LMMS/lmms.exe" # This does not work
 ```
 
-So you have to escape them with this:
+In order to fix that escape spaces with this:
 
 ```
 $ lmms-pkg --export my-project.mmpz package-directory/ --lmms-exe "D:/Program\" \"Files/LMMS/lmms.exe\"
