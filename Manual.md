@@ -38,7 +38,7 @@ $ lmms-pkg --export my-project.mmp package-directory/ --lmms-dir /home/username/
 
 ### What about *.mmpz* files? ###
 
-If you provide a *.mmpz* file, the programm decompresses it into the *.mmp* file in the package by running `lmms -d inputfile.mmpz > output.mmp`.
+If you provide a *.mmpz* file, the program decompresses it into the *.mmp* file in the package by running `lmms -d inputfile.mmpz > output.mmp`.
 This should work if LMMS is installed properly. By "properly", I mean the directory that contains the file is in the $PATH variable.
 However, if you are using a development version that is not in the $PATH, or if you are using Windows,
 you may want to specify the path of the program with `--lmms-exe`.
@@ -74,7 +74,7 @@ It is very simple
 $ lmms-pkg --import my-package.mmpk import-directory/
 ```
 
-It decompresses it into `my-package/`. The package contains:
+It decompresses it into `import-directory/`. The package contains:
 - the project file (.mmp)
 - the samples
 - the soundfont files (SF2)
