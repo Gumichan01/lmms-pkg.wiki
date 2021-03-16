@@ -102,7 +102,7 @@ and `unzip`:
 $ unzip -l my-package.mmpk
 ```
 
-but with extra checking. It checks if the compressed project file is valid and if the sample/ directory exists.
+but with extra checking. It checks if the compressed project file is valid and if the resources/ directory exists.
 
 
 ## Other things ##
