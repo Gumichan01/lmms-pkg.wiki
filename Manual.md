@@ -108,6 +108,7 @@ but with extra checking. It checks if the compressed project file is valid and i
 ## Other things ##
 
 - The program will not export a project in a directory that contains existing files.
+- The program does not export VST plugins files. So if after you imported a project you have some missing VST plugins, it's normal.
 - If the project you want to export does not use external files, the *.mmpk* file is not generated.
 
 
