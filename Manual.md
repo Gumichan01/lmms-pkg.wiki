@@ -56,7 +56,7 @@ $ lmms-pkg --export my-project.mmpz package-directory/ --lmms-exe "D:/Program\ F
 In order to fix that escape spaces with this:
 
 ```
-$ lmms-pkg --export my-project.mmpz package-directory/ --lmms-exe "D:/Program\" \"Files/LMMS/lmms.exe\"
+$ lmms-pkg --export my-project.mmpz package-directory/ --lmms-exe "D:/Program\" \"Files/LMMS/lmms.exe"
 ```
 
 or this
