@@ -6,10 +6,10 @@
 ### A simple example ###
 
 ```
-$ lmms-pkg --export my-project.mmp package-directory/	# It also works with *.mmpz* files
+$ lmms-pkg --export my-project.mmp packaged-project/
 ```
 
-It generates *package-directory.mmpk*. You can manipulate it as a ZIP file.
+It generates *packaged-project.mmpk*. You can manipulate it as a ZIP file.
 
 
 ### SF2 ###
@@ -17,15 +17,15 @@ It generates *package-directory.mmpk*. You can manipulate it as a ZIP file.
 By default, SF2 files are exported, if you don't want your soundfont file(s) to be exported, use `--no-sf2`.
 
 ```
-$ lmms-pkg --export my-project.mmp package-directory/ --no-sf2
+$ lmms-pkg --export my-project.mmp packaged-project/ --no-sf2
 ```
 
-### No zip ###
+### No Zip ###
 
 You can decide to not compress the package directory by using `--no-zip`
 
 ```
-$ lmms-pkg --export my-project.mmp package-directory/ --no-zip
+$ lmms-pkg --export my-project.mmp packaged-project/ --no-zip
 ```
 
 ### LMMS_Data directory ###
@@ -33,15 +33,20 @@ $ lmms-pkg --export my-project.mmp package-directory/ --no-zip
 Some of your samples may be located in the `LMMS_Data` directory, or in one of those sub-directories. You can tell the program to search for them into the repository with `--lmms-dir`.
 
 ```
-$ lmms-pkg --export my-project.mmp package-directory/ --lmms-dir /home/username/LMMS_Data/samples/
+$ lmms-pkg --export my-project.mmp packaged-project/ --lmms-dir /home/username/LMMS_Data/samples/
+```
+
+On Windows, if your path contains spaces (for example `D:/Program Files/LMMS_Data/samples`) you have to specify the path in quotes like this:
+
+```
+$ lmms-pkg --export my-project.mmp package-directory/ --lmms-dir "D:/Program Files/LMMS_Data/samples"
 ```
 
 ### What about *.mmpz* files? ###
 
 If you provide a *.mmpz* file, the program decompresses it into the *.mmp* file in the package by running `lmms -d inputfile.mmpz > output.mmp`.
 This should work if LMMS is installed properly. By "properly", I mean the directory that contains the file is in the $PATH variable.
-However, if you are using a development version that is not in the $PATH, or if you are using Windows,
-you may want to specify the path of the program with `--lmms-exe`.
+However, if you are using a development version that is not in the $PATH, or if you are using Windows, you may want to specify the path of the program with `--lmms-exe`.
 
 ```
 $ lmms-pkg --export my-project.mmpz package-directory/ --lmms-exe path/to/lmms
@@ -53,7 +58,7 @@ On Windows, if your LMMS executable is in a path that contains spaces ("Program 
 $ lmms-pkg --export my-project.mmpz package-directory/ --lmms-exe "D:/Program\ Files/LMMS/lmms.exe" # This does not work
 ```
 
-In order to fix that escape spaces with this:
+Getting the path between quotes is not enough in this case, because the space is considered as a separator between arguments. In order to fix that, you have to escape thoses spaces with this:
 
 ```
 $ lmms-pkg --export my-project.mmpz package-directory/ --lmms-exe "D:/Program\" \"Files/LMMS/lmms.exe"
@@ -77,7 +82,7 @@ $ lmms-pkg --import my-package.mmpk import-directory/
 It decompresses it into `import-directory/`. The package contains:
 - the project file (.mmp)
 - the samples
-- the soundfont files (SF2)
+- the soundfont files (SF2) if any
 
 LMMS Packager sets the proper paths to the sample/SF2 files during the import so you can get the project configured and ready to be used.
 
