@@ -20,7 +20,7 @@ By default, SF2 files are exported, if you don't want your soundfont file(s) to 
 $ lmms-pkg --export my-project.mmp packaged-project/ --no-sf2
 ```
 
-### No Zip ###
+### No zip ###
 
 You can decide to not compress the package directory by using `--no-zip`
 
@@ -101,14 +101,17 @@ It is more or less what you do with `zip`:
 $ zip -T my-package.mmpk
 ```
 
-and `unzip`:
-
-```
-$ unzip -l my-package.mmpk
-```
-
 but with extra checking. It checks if the compressed project file is valid and if the resources/ directory exists.
 
+## Info ##
+
+You can get information about a package (available in v0.3).
+
+```
+$ lmms-pkg --info my-package.mmpk
+```
+
+It displays information about the project (name, version, time signature, BPM) and lists every samples contained in the package.
 
 ## Other things ##
 
