@@ -103,9 +103,9 @@ $ zip -T my-package.mmpk
 
 but with extra checking. It checks if the compressed project file is valid and if the resources/ directory exists.
 
-## Info ##
+## Info (available in v0.3) ##
 
-You can get information about a package (available in v0.3).
+You can get information about a package.
 
 ```
 $ lmms-pkg --info my-package.mmpk
