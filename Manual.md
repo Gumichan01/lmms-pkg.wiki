@@ -20,7 +20,10 @@ By default, SF2 files are exported, if you don't want your soundfont file(s) to 
 $ lmms-pkg --export my-project.mmp packaged-project/ --no-sf2
 ```
 
-### No zip ###
+In v0.3, SF2 files will not be exported by default. So you will have to indicate that you want to export those files too.
+That is why `--no-sf2` will be removed and replaced by `--sf2`.
+
+### No Zip ###
 
 You can decide to not compress the package directory by using `--no-zip`
 
