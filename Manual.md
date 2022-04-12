@@ -119,7 +119,7 @@ It displays information about the project (name, version, time signature, BPM) a
 ## Other things ##
 
 - The program will not export a project in a directory that contains existing files.
-- The program does not export VST plugins files. So if after you imported a project you have some missing VST plugins, it's normal.
+- The program does not export VST plugins files. So if you import a project that uses VST instruments plugins, it is normal to have error messages due to missing plugins.
 - If the project you want to export does not use external files, the *.mmpk* file is not generated.
 
 
