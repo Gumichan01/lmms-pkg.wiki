@@ -6,10 +6,10 @@
 ```
 $ lmms-pkg --help
 Usage:
-lmms-pkg-dbg.exe --check  [--verbose] <file>
-lmms-pkg-dbg.exe --info   [--verbose] <file>
-lmms-pkg-dbg.exe --pack   [--no-zip] [--sf2] [--verbose] [--rsc-dirs <path/to/data>] --target <dir> <file>
-lmms-pkg-dbg.exe --unpack [--verbose] --target <dir> <file>
+lmms-pkg --check  [--verbose] <file>
+lmms-pkg --info   [--verbose] <file>
+lmms-pkg --pack   [--no-zip] [--sf2] [--verbose] [--rsc-dirs <path/to/data>] --target <dir> <file>
+lmms-pkg --unpack [--verbose] --target <dir> <file>
 
 The LMMS package manager
 
