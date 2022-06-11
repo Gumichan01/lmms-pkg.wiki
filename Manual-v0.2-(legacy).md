@@ -1,7 +1,8 @@
+# LMMS Packager manual v0.2 (Legacy) #
 
-# LMMS Packager manual v0.2 #
+This manual is only for LMMS Packager v0.2. This legacy version is not supported.
+Please refers to the new version.
 
-This manual is only for LMMS Packager v0.2.
 
 ## Export ##
 
