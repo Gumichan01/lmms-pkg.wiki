@@ -29,7 +29,7 @@ Options:
 -v, --verbose    Verbose mode
 ```
 
-## Export ##
+## Pack ##
 
 ### A simple example ###
 
@@ -100,7 +100,7 @@ $ lmms-pkg -p --lmms-exe "\"D:/Program\" \"Files/LMMS/lmms.exe\"" -t packaged-pr
 ```
 
 
-## Import ##
+## Unpack ##
 
 It is very simple
 
