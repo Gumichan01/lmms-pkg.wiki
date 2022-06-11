@@ -68,7 +68,7 @@ $ lmms-pkg -p --rsc-dirs /home/username/LMMS_Data/samples/ -t packaged-project/ 
 On Windows, if your path contains spaces (for example `D:/Program Files/LMMS_Data/samples`) you have to specify the path in quotes like this:
 
 ```
-$ lmms-pkg -p --lmms-dir "D:/Program Files/LMMS_Data/samples" -t packaged-project/ my-project.mmp
+$ lmms-pkg -p --rsc-dirs "D:/Program Files/LMMS_Data/samples" -t packaged-project/ my-project.mmp
 ```
 
 ### What about *.mmpz* files? ###
